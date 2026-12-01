@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Leads Admin | Powerful Pest Management</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body class="admin">
+
+<!-- Login -->
+<section id="login-view" class="login-view">
+  <form id="login-form" class="login-card">
+    <img src="assets/img/logo.svg" alt="Powerful Pest Management" width="230" height="56">
+    <h1>Leads dashboard</h1>
+    <p>Staff only. Enter the admin password.</p>
+    <div class="field"><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" required></div>
+    <div class="login-err" id="login-err" aria-live="polite"></div>
+    <button class="btn btn-red btn-block" type="submit">Log in</button>
+    <a class="back" href="./">← Back to website</a>
+  </form>
+</section>
+
+<!-- Dashboard -->
+<section id="app-view" hidden>
+  <header class="a-head">
+    <div class="wrap">
+      <a href="./" class="logo"><img src="assets/img/logo.svg" alt="Powerful Pest Management" height="40"></a>
+      <div class="a-actions">
+        <span class="a-updated" id="updated"></span>
+        <button class="btn btn-outline btn-sm" id="refresh" type="button">Refresh</button>
+        <button class="btn btn-dark btn-sm" id="export" type="button">Export CSV</button>
+        <button class="btn btn-sm a-logout" id="logout" type="button">Log out</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap a-main">
+    <div class="a-stats" id="stats"></div>
+
+    <div class="a-tools">
+      <div class="a-tabs" id="tabs" role="tablist"></div>
+      <div class="a-filters">
+        <select id="type-filter" aria-label="Lead type"><option value="">All types</option><option value="estimate">Estimates</option><option value="appointment">Service requests</option></select>
+        <input id="search" type="search" placeholder="Search name, phone, ZIP, pest…" aria-label="Search leads">
+      </div>
+    </div>
+
+    <div class="a-list" id="list"></div>
+  </main>
+</section>
+
+<!-- Lead drawer -->
+<div class="drawer-bg" id="drawer-bg" hidden></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="d-name"></aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/admin.js"></script>
+</body>
+</html>

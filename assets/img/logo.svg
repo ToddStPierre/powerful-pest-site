@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Powerful Pest Management">
+  <title>Powerful Pest Management</title>
+  <!-- Shield -->
+  <path d="M34 4 L62 13 V38 C62 56 50 68 34 76 C18 68 6 56 6 38 V13 Z" fill="#c8161d"/>
+  <path d="M34 10 L56 17 V38 C56 52 47 62 34 69 C21 62 12 52 12 38 V17 Z" fill="#0e0e10"/>
+  <!-- Lightning bolt "power" -->
+  <path d="M38 18 L22 42 H32 L28 62 L46 35 H35 Z" fill="#f4b400"/>
+  <!-- Wordmark -->
+  <text x="74" y="38" font-family="Anton, Impact, 'Arial Narrow', sans-serif" font-size="34" fill="#0e0e10" letter-spacing="0.5">POWERFUL</text>
+  <rect x="74" y="45" width="212" height="2" fill="#c8161d"/>
+  <text x="74" y="66" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="13.5" fill="#c8161d" letter-spacing="3.2">PEST MANAGEMENT</text>
+</svg>
