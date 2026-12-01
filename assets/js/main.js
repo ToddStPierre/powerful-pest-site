@@ -105,7 +105,7 @@
       let bad = !el.value.trim();
       if (n === "phone") bad = digits(el.value).length < 10;
       if (n === "zip") bad = !/^\d{5}$/.test(el.value);
-      if (n === "email" && el.value) bad = !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value);
+      if (n === "email") bad = !!el.value.trim() && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim()); // optional
       el.closest(".field")?.classList.toggle("invalid", bad);
       if (bad && !first) first = el;
     });
